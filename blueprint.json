@@ -1,0 +1,186 @@
+{
+ "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+ "meta": {
+  "title": "Nutmeg Aerial Media: one-page Elementor demo"
+ },
+ "landingPage": "/",
+ "preferredVersions": {
+  "php": "8.3",
+  "wp": "latest"
+ },
+ "login": true,
+ "steps": [
+  {
+   "step": "installPlugin",
+   "pluginData": {
+    "resource": "wordpress.org/plugins",
+    "slug": "elementor"
+   },
+   "options": {
+    "activate": true
+   }
+  },
+  {
+   "step": "installTheme",
+   "themeData": {
+    "resource": "wordpress.org/themes",
+    "slug": "hello-elementor"
+   },
+   "options": {
+    "activate": true
+   }
+  },
+  {
+   "step": "mkdir",
+   "path": "/wordpress/wp-content/uploads/nutmeg"
+  },
+  {
+   "step": "writeFile",
+   "path": "/wordpress/wp-content/uploads/nutmeg/agriculture.webp",
+   "data": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/ksiva/nutmeg-aerial-demo/main/site/agriculture.webp"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/wordpress/wp-content/uploads/nutmeg/construction.webp",
+   "data": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/ksiva/nutmeg-aerial-demo/main/site/construction.webp"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/wordpress/wp-content/uploads/nutmeg/drone.webp",
+   "data": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/ksiva/nutmeg-aerial-demo/main/site/drone.webp"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/wordpress/wp-content/uploads/nutmeg/estate.webp",
+   "data": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/ksiva/nutmeg-aerial-demo/main/site/estate.webp"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/wordpress/wp-content/uploads/nutmeg/estate2.webp",
+   "data": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/ksiva/nutmeg-aerial-demo/main/site/estate2.webp"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/wordpress/wp-content/uploads/nutmeg/events.webp",
+   "data": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/ksiva/nutmeg-aerial-demo/main/site/events.webp"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/wordpress/wp-content/uploads/nutmeg/golf.webp",
+   "data": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/ksiva/nutmeg-aerial-demo/main/site/golf.webp"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/wordpress/wp-content/uploads/nutmeg/golf2.webp",
+   "data": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/ksiva/nutmeg-aerial-demo/main/site/golf2.webp"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/wordpress/wp-content/uploads/nutmeg/home2.webp",
+   "data": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/ksiva/nutmeg-aerial-demo/main/site/home2.webp"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/wordpress/wp-content/uploads/nutmeg/nutmeg-logo-compact-dark.png",
+   "data": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/ksiva/nutmeg-aerial-demo/main/site/nutmeg-logo-compact-dark.png"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/wordpress/wp-content/uploads/nutmeg/nutmeg-logo-dark.png",
+   "data": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/ksiva/nutmeg-aerial-demo/main/site/nutmeg-logo-dark.png"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/wordpress/wp-content/uploads/nutmeg/nutmeg-site.css",
+   "data": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/ksiva/nutmeg-aerial-demo/main/site/nutmeg-site.css"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/wordpress/wp-content/uploads/nutmeg/page.json",
+   "data": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/ksiva/nutmeg-aerial-demo/main/site/page.json"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/wordpress/wp-content/uploads/nutmeg/realestate.webp",
+   "data": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/ksiva/nutmeg-aerial-demo/main/site/realestate.webp"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/wordpress/wp-content/uploads/nutmeg/resort.webp",
+   "data": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/ksiva/nutmeg-aerial-demo/main/site/resort.webp"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/wordpress/wp-content/uploads/nutmeg/roof.webp",
+   "data": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/ksiva/nutmeg-aerial-demo/main/site/roof.webp"
+   }
+  },
+  {
+   "step": "writeFile",
+   "path": "/wordpress/wp-content/uploads/nutmeg/ski.webp",
+   "data": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/ksiva/nutmeg-aerial-demo/main/site/ski.webp"
+   }
+  },
+  {
+   "step": "mkdir",
+   "path": "/wordpress/wp-content/mu-plugins"
+  },
+  {
+   "step": "writeFile",
+   "path": "/wordpress/wp-content/mu-plugins/nutmeg-loader.php",
+   "data": {
+    "resource": "url",
+    "url": "https://raw.githubusercontent.com/ksiva/nutmeg-aerial-demo/main/nutmeg-loader.php"
+   }
+  }
+ ]
+}
