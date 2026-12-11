@@ -26,3 +26,9 @@ add_action('init', function () {
     if (class_exists('\Elementor\Plugin')) { \Elementor\Plugin::$instance->files_manager->clear_cache(); }
     update_option('nm_page_mtime', $m);
 }, 99);
+/* Demo shortcut: /?nm_edit=1 opens the Nutmeg page in the Elementor editor. */
+add_action('init', function () {
+    if (!isset($_GET['nm_edit'])) return;
+    $id = (int) get_option('nm_page_id');
+    if ($id) { wp_safe_redirect(admin_url("post.php?post=$id&action=elementor")); exit; }
+}, 120);
